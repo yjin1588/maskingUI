@@ -1,0 +1,17 @@
+# Data and results
+data/
+output_masks/
+progress.json
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# UI related
+.gradio/
